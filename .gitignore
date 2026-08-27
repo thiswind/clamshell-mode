@@ -1,0 +1,16 @@
+# Binaries & app bundle
+ClamshellMode
+ClamshellMode.app
+*.app
+
+# macOS
+.DS_Store
+._*
+
+# Go
+*.test
+*.out
+vendor/
+
+# Build intermediates
+build/
